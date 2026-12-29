@@ -1,0 +1,6 @@
+{
+  "name": "Workshop Machine Failure Forecaster (ML-10)",
+  "description": "Industrial predictive maintenance and machine failure forecasting system with SQLite persistence, UCI AI4I 2020 dataset validation, Scikit-learn compatible ML training and evaluation, risk alerts, inspection scheduling, and audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
